@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="fa-IR" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Finer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+  </head>
+  <body>
+    <header class="w-full flex justify-between items-center px-10 py-6 text-sm shadow-md bg-white">
+      <div class="flex *:px-3 *:py-1.5 *:rounded-md *:duration-300 *:hover:bg-zinc-500 gap-3 *:text-lg">
+        <a href="#">
+          Job Opportunities
+        </a><a href="#">
+          Recommended Jobs
+        </a>
+        <a href="#">
+          Companies
+        </a>
+      </div>
+      <div>
+        <a href="#" class="flex items-center gap-3">
+          <i class="fas fa-briefcase text-2xl text-zinc-500"></i>
+          <span class="text-xl">
+            JOB FINER
+          </span>
+        </a>
+      </div>
+
+    </header>
+    <main class="container my-20 mx-auto">
+      <h1 class="text-2xl">Find Your Dream Job</h1>
+      <div>
+        <div class="flex items-center gap-3 mt-5">
+          <input type="text" class="input-element" placeholder="What job?" id="work-input">
+          <input type="text" class="input-element" placeholder="which city?" id="city-input">
+          <div class="flex items-center gap-4 ml-5">
+            <div class="flex items-center gap-2">
+              <span class="text-sm text-zinc-600">Remote</span>
+              <div class="checkbox">
+                <label class="peer">
+                  <input type="checkbox" id="remoteOnly-checkbox">
+                </label>
+                <div class="peer-has-checked:translate-x-4.25 duration-150 circle"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-sm text-zinc-600">Full time</span>
+              <div class="checkbox">
+                <label class="peer">
+                  <input type="checkbox" id="fullTime-checkbox">
+                </label>
+                <div class="peer-has-checked:translate-x-4.25 duration-150 circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-6 flex items-center gap-3">
+          <div>
+            <p class="text-sm text-zinc-700">
+              Salary up to : <span class="price-range text-2xl">50,000,000</span> Toman
+            </p>
+            <input type="range" 
+            class="h-1.5 w-72 accent-black border-none"
+            id="price-range-input"
+            step="1000000"
+            value="50000000"
+            min="10000000"
+            max="80000000"
+             >
+          </div>
+          <button id="search-btn" class="duration-150 focus-within:ring-4 ring-zinc-700/50  items-center gap-2 bg-linear-to-t from-zinc-950 to-zinc-700 h-10 text-white px-4 rounded-md text-sm ">
+             <i class="fas fa-search"></i>
+             <span>Search job</span>
+          </button>
+        </div>
+      </div>
+      <section class="mt-20">
+        <h2 class="text-2xl">Jobs List</h2>
+        <section class="jobs-container">
+          <!-- Data Loaded From JS -->
+        </section>
+        
+      </section>
+
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
